@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file.
 
+## v1.2.0 — 2026-12-17
+
+### ✨ Features
+- **canary**: add practice 17 to verify PR escalation ([addae77](https://github.com/cutver/sandbox/commit/addae77f0e5ce9f83f9cca293f204498294bf0c2)) by @Row0902
+
+
+### 🐛 Fixes
+- **canary**: wire cutver/release-pr@v1 workflow and release_notes gate ([7fd3054](https://github.com/cutver/sandbox/commit/7fd305461e7f7dc28e20ffcfbfa4a07e081448c9)) by @Row0902
+
+
+### 🛠️ Maintenance
+- **release**: draft notes for v1.2.0 ([bae0108](https://github.com/cutver/sandbox/commit/bae0108c232ee020a9e91390554b7f9b229f675d)) by @cutver-release[bot]
+- **plugin**: pin github-publish 0.2.1 ([acf6411](https://github.com/cutver/sandbox/commit/acf6411605bd61bbed030201b37d2ece5e404a03)) by @Row0902
+
+
+### 👥 Contributors
+@Row0902
+
+[Compare v1.1.0...v1.2.0](https://github.com/cutver/sandbox/compare/v1.1.0...v1.2.0)
 ## v1.1.0 — 2026-11-12
 
 ### ✨ Features
